@@ -1,0 +1,170 @@
+
+/* =================================
+   MISSION & VISION SECTION
+================================= */
+
+.mission-section {
+  width: 100%;
+  padding: 110px 7%;
+  background: #0b1424;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.mission-container {
+  max-width: 1380px;
+  margin: 0 auto;
+}
+
+/* SECTION HEADING */
+
+.mission-heading {
+  max-width: 680px;
+  margin-bottom: 55px;
+}
+
+.mission-heading > span {
+  display: inline-block;
+  color: #2dd4bf;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.mission-heading h2 {
+  font-size: clamp(32px, 4vw, 52px);
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.mission-heading h2 span {
+  background: linear-gradient(90deg, #a78bfa, #2dd4bf);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.mission-heading p {
+  color: #a7b1c2;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* MISSION AND VISION GRID */
+
+.mission-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+/* INDIVIDUAL CARDS */
+
+.mission-card {
+  position: relative;
+  padding: 38px;
+  min-height: 320px;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(145deg, #142139, #101b2e);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-radius: 20px;
+  overflow: hidden;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.mission-card:hover {
+  transform: translateY(-8px);
+  border-color: #8b5cf6;
+}
+
+/* ICON */
+
+.mission-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30px;
+  border-radius: 16px;
+  background: rgba(139, 92, 246, 0.16);
+  color: #c4b5fd;
+  font-size: 30px;
+}
+
+/* CARD TEXT */
+
+.mission-number {
+  color: #2dd4bf;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 18px;
+}
+
+.mission-card h3 {
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+
+.mission-card p {
+  max-width: 520px;
+  color: #a7b1c2;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+/* BOTTOM DECORATIVE LINE */
+
+.mission-line {
+  width: 65px;
+  height: 3px;
+  margin-top: auto;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #8b5cf6, #2dd4bf);
+  transition: width 0.3s ease;
+}
+
+.mission-card:hover .mission-line {
+  width: 120px;
+}
+
+/* VISION CARD DIFFERENT ACCENT */
+
+.vision-card .mission-icon {
+  background: rgba(45, 212, 191, 0.12);
+  color: #5eead4;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+  .mission-section {
+    padding: 80px 6%;
+  }
+
+  .mission-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mission-card {
+    min-height: 290px;
+    padding: 28px;
+  }
+
+  .mission-card h3 {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 480px) {
+  .mission-heading h2 {
+    font-size: 32px;
+  }
+
+  .mission-heading p {
+    font-size: 14px;
+  }
+}

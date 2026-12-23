@@ -1,0 +1,235 @@
+
+/* =================================
+   NAVBAR MAIN
+================================= */
+
+.navbar {
+  width: 100%;
+  background: #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 3px 20px rgba(16, 24, 39, 0.06);
+}
+
+.nav-container {
+  width: 90%;
+  max-width: 1300px;
+  min-height: 85px;
+  margin: auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+/* =================================
+   BRAND LOGO
+================================= */
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.brand-icon {
+  width: 43px;
+  height: 43px;
+  border-radius: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(
+    135deg,
+    #7564f5,
+    #19c6b0
+  );
+
+  color: white;
+  font-size: 25px;
+  font-weight: 800;
+  font-family: var(--font-heading);
+}
+
+.brand-text h2 {
+  font-size: 23px;
+  color: var(--dark);
+  line-height: 1.1;
+}
+
+.brand-text span {
+  font-size: 9px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  color: var(--text-light);
+}
+
+
+/* =================================
+   NAVIGATION MENU
+================================= */
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+}
+
+.nav-link {
+  color: var(--text-dark);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: var(--primary);
+}
+
+
+/* =================================
+   DROPDOWN
+================================= */
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-trigger {
+  background: transparent;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.dropdown-trigger span {
+  font-size: 17px;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 35px;
+  left: 0;
+
+  min-width: 220px;
+  padding: 10px;
+
+  background: white;
+  border-radius: 12px;
+
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+  border: 1px solid var(--border);
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 11px 12px;
+
+  color: var(--text-dark);
+  font-size: 14px;
+  border-radius: 7px;
+}
+
+.dropdown-menu a:hover {
+  background: #f0efff;
+  color: var(--primary);
+}
+
+
+/* =================================
+   CTA BUTTON
+================================= */
+
+.nav-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 12px 21px;
+  border-radius: var(--button-radius);
+
+  background: var(--primary);
+  color: white;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  transition: all 0.3s ease;
+}
+
+.nav-cta:hover {
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+.nav-cta span {
+  font-size: 17px;
+}
+
+
+/* =================================
+   MOBILE MENU BUTTON
+================================= */
+
+.menu-toggle {
+  display: none;
+  background: transparent;
+  color: var(--dark);
+  font-size: 27px;
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 900px) {
+
+  .nav-container {
+    min-height: 75px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-menu {
+    display: none;
+
+    position: absolute;
+    top: 75px;
+    left: 0;
+
+    width: 100%;
+    padding: 25px 5%;
+
+    background: white;
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.08);
+
+    flex-direction: column;
+    align-items: stretch;
+    gap: 18px;
+  }
+
+  .nav-menu.active {
+    display: flex;
+  }
+
+  .dropdown-menu {
+    position: static;
+    margin-top: 10px;
+    box-shadow: none;
+    background: #f7f7fb;
+  }
+
+  .nav-cta {
+    justify-content: center;
+  }
+
+}

@@ -1,0 +1,112 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+
+:root {
+  --primary: #7564f5;
+  --primary-dark: #6252dc;
+  --secondary: #19c6b0;
+
+  --dark: #101827;
+  --dark-light: #182438;
+
+  --white: #ffffff;
+  --light-bg: #f4f5fa;
+
+  --text-dark: #172033;
+  --text-light: #697386;
+
+  --border: #e5e7eb;
+
+  
+  --font-heading: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  --section-padding: 100px 0;
+
+  --card-radius: 18px;
+  --button-radius: 8px;
+
+  --shadow:0 10px 30px rgba(16, 24, 39, 0.08);
+}
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--white);
+  color: var(--text-dark);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+}
+
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+
+::selection {
+  background: var(--primary);
+  color: var(--white);
+}
+
+
+
+@media (max-width: 768px) {
+  :root {
+    --section-padding: 65px 0;
+  }
+
+  .container {
+    width: 92%;
+  }
+}
